@@ -1,0 +1,14 @@
+{
+    "name": "niken/niken-store",
+    "description": "Niken Store - Toko Online PHP Native",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpspreadsheet": "^1.28",
+        "dompdf/dompdf": "^2.0",
+        "phpoffice/phpword": "^1.0"
+    },
+    "config": {
+        "allow-plugins": {}
+    }
+}
